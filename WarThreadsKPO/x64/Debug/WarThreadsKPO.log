@@ -1,0 +1,10 @@
+﻿  WarThreads.cpp
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(61,16): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(61,19): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(100,16): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(100,19): warning C4838: conversion from 'int' to 'SHORT' requires a narrowing conversion
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(134,10): warning C4311: 'type cast': pointer truncation from 'LPVOID' to 'long'
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(134,10): warning C4302: 'type cast': truncation from 'LPVOID' to 'long'
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(212,5): warning C4312: 'type cast': conversion from 'int' to 'void *' of greater size
+C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\WarThreadsKPO\WarThreads.cpp(295,42): warning C4312: 'type cast': conversion from 'LONG' to 'void *' of greater size
+  WarThreadsKPO.vcxproj -> C:\Users\Acer\Documents\ШКОЛА САМИРА\WarThreadsKPO\x64\Debug\WarThreadsKPO.exe
